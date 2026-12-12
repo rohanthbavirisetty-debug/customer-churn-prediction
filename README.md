@@ -80,5 +80,5 @@ customer-churn-app/
 - More comprehensive model evaluation
 
 ## Author
-B.Tech Computer Science Student
+B.B. ROHANTH
 
